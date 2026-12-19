@@ -28,6 +28,6 @@ This project investigates an alternative synthesis route for diethyl oxalate (DE
 
 ## Scope and limitations
 
-The repository documents a conceptual simulation, not an operating procedure, industrial validation or a claim that the chemical route is newly discovered. Real-world scale-up would require further experimental validation, economic analysis and formal process-safety review. The case has not been independently re-run for this documentation update.
+The repository documents a conceptual simulation, not an operating procedure, industrial validation or a claim that the chemical route is newly discovered. Real-world scale-up would require further experimental validation, economic analysis and formal process-safety review.
 
 **Tools:** Aspen HYSYS · Process Design · Reaction Engineering · Unit Operations · Process Integration
